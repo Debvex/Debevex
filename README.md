@@ -10,7 +10,7 @@
 ### About Me: 
 
 - 3rd Year B.Tech IT undergraduate in KGEC
-- Possess comprehensive, practical experience in AI Engineering, Full-Stack Development, and DevOps(ongoing).
+- Possess practical knowledge in AI Engineering, Full-Stack Development, and DevOps(ongoing).
 - Leverage AI pair-programming tools to implement logic, accelerate development cycles, optimize code quality, streamline debugging.
 - ex-IEEE SMC SBC student member.
 
